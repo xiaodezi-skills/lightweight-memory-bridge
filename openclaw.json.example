@@ -1,0 +1,11 @@
+{
+  "memory_bridge": {
+    "memory_dir": "~/.stepclaw/memory_bridge",
+    "auto_save": true,
+    "auto_load": true,
+    "max_memories_per_session": 10,
+    "search_depth": 30,
+    "importance_threshold": "medium",
+    "cleanup_after_days": 90
+  }
+}
